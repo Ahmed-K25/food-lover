@@ -1,0 +1,65 @@
+body{
+  font-family: sans-serif;
+  background-image:url(./img/lo.jpg);
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+form{
+  border: 0.1px solid;
+  border-radius: 20px;
+  margin: 200px auto;
+  padding: 0px 20px;
+  width: 450px;
+  background-color: transparent;
+  color: #e4b95b;
+  text-align: center;
+  backdrop-filter: bulr(6px);
+}
+
+h1{
+  cursor: default;
+  color: white;
+}
+
+p{
+  font-size: small;
+}
+
+input{
+  width: 400px;
+  padding:8px;
+  margin: 8px;
+  border-radius: 18px;
+  background-color: transparent;
+  border: 0.1px solid #e4b95b;
+  color: #e4b95b;
+  outline: none;
+}
+
+input::placeholder{
+  color: #ffffff;
+  opacity: 0.5;
+}
+
+button{
+  width: 80px;
+  padding:6px;
+  margin: 10px;
+  border-radius:20px;
+  border: none;
+  border:0.1px solid transparent;
+  font-size: medium;
+  margin: 15px 1px;
+  cursor: pointer;
+}
+
+button:hover{
+  background-color:#e4b95b;
+  color: white;
+
+}
+
+h1:hover{
+  color: #e4b95b;
+}
